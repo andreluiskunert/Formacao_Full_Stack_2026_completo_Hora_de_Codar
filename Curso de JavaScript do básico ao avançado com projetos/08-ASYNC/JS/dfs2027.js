@@ -68,4 +68,43 @@ const p3 = new Promise((resolve, reject)=>{
 });
 Promise.all([p1, p2, p3]).then((values) => console.log(values))
 console.log("--//-----///----")
+// sÁBADO_D'noite,28/11/2026
+console.log("7ªAsync Functions ")
+async function somarComDelay(a, b) {
+   return a + b
+}
+somarComDelay(4, 2).then((value)=> {
+  console.log(`O valor da soma é: ${value}`)
+})
+console.log("teste async")
+console.log("--//-----///----")
+// sÁBADO_D'noite,28/11/2026
+console.log("8ª Instrução Await ")
+ function somarComDelay() {
+  return new Promise(resolve =>{
+    setTimeout(()=>{
+     resolve("Resolveu...")
+    }, 2000)
+  })
+
+}
+async function chamadasAsync() {
+  console.log("Chamando a Promise, e esperando o resultado")
+  const result = await resolveComDelay()
+  console.log(`O resultado chegou: ${result}`)
+}
+chamadasAsync()
+console.log("teste async")
+console.log("--//-----///----")
+// sÁBADO_D'noite,28/11/2026
+console.log("9ª Generators ")
+function* generator(){
+  yield 1;
+  yield ;;
+}
+const gen = generator().value;
+console.log(gen.next().value);
+console.log(gen.next().value);
+
+console.log("--//-----///----")
 console.log("That’s all for today, folks.")
