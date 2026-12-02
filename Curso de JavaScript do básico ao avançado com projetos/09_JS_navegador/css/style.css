@@ -1,0 +1,14 @@
+img{
+    width: 25%;
+    height: 100%;
+}
+.rodape{
+    background-color: aqua;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    align-items: center;
+    text-align: center;
+    font-size: 1.4rem;
+    padding: 14px;
+    position: relative;
+}
