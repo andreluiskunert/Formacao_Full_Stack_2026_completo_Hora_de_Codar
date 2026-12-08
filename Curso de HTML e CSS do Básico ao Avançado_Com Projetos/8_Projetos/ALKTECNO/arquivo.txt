@@ -1,0 +1,99 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FrontPage</title>
+    <link rel="stylesheet" href="css/style.css">
+     <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+</head>
+<body>
+    <marquee> Aqui teremos outro projeto </marquee>
+    <h1>Página de Produto</h1>
+    <div class="header">
+        <div class="nav-container">
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#">Camisa</a></li>
+                    <li><a href="#">Calças</a></li>
+                    <li><a href="#">Acessórios</a></li>
+                </ul>
+                <img id="logo" src="img/logo.png" alt="loja de roupas" srcset="">
+                <div class="header-icons">
+                    <div class="fas-fa-search"></div>
+                </div>
+                <div class="header-icons">
+                    <div class="fas fa-shopping-cart"></div>
+                </div>
+                <div class="product-detail">
+                    <h2>Gola Polo Sport</h2>
+                </div>
+               
+            </nav>
+        </div>
+    </div>
+    <div class="product-container">
+        <div class="product-image">
+            <img src="img/camisa gola polo azul_Marinho.jpg" alt="" srcset="">
+            <!-- Sabado_D'Noite, 05/12/2026
+          -->
+            <p2 class="product-title">Camisa com gola azul Marinho</p2>
+            <div class="product-meta">
+      <p class="product-price"> R$ 100,00 </p>
+      <div class="product-colors">
+        <h3>Cores disponíveis</h3>
+        <ul class="color-list">
+            <li class="color-option" data-color="Dark Navy"> Azul Escuro</li>
+            <li class="color-option" data-color="Black"> Preta </li>
+            <li class="color-option" data-color="Grey"> Cinza </li>
+
+        </ul>
+      </div>
+      <div class="product-size">
+        <h3> Selecione o tamanho:</h3>
+        <select name="sizes" id="size-select">
+            <option value="small">P</option>
+             <option value="medium">M</option>
+              <option value="large">G</option>
+               <option value="xl">GG</option>
+
+        </select>
+      </div>
+         <button class="add-to-cart-btn">Adicionar ao carrinho </button>
+          <div class="product-description">
+            <h2>Detalhes do Produto</h2>
+            <p>Camisa de alta qualidades...</p>
+          </div>
+            </div>
+        </div>
+      
+        
+        <div class="product-meta">
+            <div class="product-rating-and-reviews">
+                <i class="fa fa-star"></i>  
+                <i class="fa fa-star"></i>  
+                <i class="fa fa-star"></i> 
+                <i class="fa fa-star"></i> 
+                <i class="fa fa-star"></i> 
+            <span class="reviews-count"> 78 avaliações </span>
+            </div>
+
+    </div>
+    </div> 
+    <!-- Quarta-feira_D'noite, 02/12/2026
+                 Seção da Transparency-section-->
+   <div class="transparency-section">
+    <div class="transparency-box">
+        <h2>Transparência total</h2>
+        <p>Algum texto</p>
+    </div>
+   </div>
+    
+</body>
+  <footer class="rodape">
+        André Luis Kunert_Técnico em Informática e Analista de TI & Sistemas_2026
+    </footer>
+</html> -->
