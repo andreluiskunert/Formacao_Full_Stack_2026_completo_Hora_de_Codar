@@ -16,3 +16,15 @@ const productsQuery = document.querySelectorAll(".product")
 console.log(productsQuery)
 const mainContainer = document.querySelector("#main-container")
 console.log(mainContainer)
+// Sequnda-feira_D'noite, 07/12/2026
+// 6ª insertBefore
+const p = document.createElement("p")
+console.log(p)
+const header = title.parentElement;
+header.insertBefore(p, title)
+console.log(header)
+// 7ª appendchild
+const navLinks = document.querySelector("nav ul")
+const li = document.createElement("li")
+navLinks.appendChild(li)
+console.log()
