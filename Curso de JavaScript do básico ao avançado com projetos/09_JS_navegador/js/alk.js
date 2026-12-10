@@ -28,3 +28,7 @@ const navLinks = document.querySelector("nav ul")
 const li = document.createElement("li")
 navLinks.appendChild(li)
 console.log()
+// Quarta-feira_D'noite,06/12/20026
+const navLinks = document.querySelector("nav li")
+const li = document.createElement("li")
+navLinks.appendChild(li)
