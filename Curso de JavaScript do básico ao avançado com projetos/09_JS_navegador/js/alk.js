@@ -24,11 +24,15 @@ const header = title.parentElement;
 header.insertBefore(p, title)
 console.log(header)
 // 7ª appendchild
-const navLinks = document.querySelector("nav ul")
-const li = document.createElement("li")
-navLinks.appendChild(li)
-console.log()
+// const navLinks = document.querySelector("nav ul")
+// const li = document.createElement("li")
+// navLinks.appendChild(li)
+// console.log()
 // Quarta-feira_D'noite,06/12/20026
-const navLinks = document.querySelector("nav li")
-const li = document.createElement("li")
-navLinks.appendChild(li)
+// const navLinks = document.querySelector("nav li")
+// const li = document.createElement("li")
+// navLinks.appendChild(li)
+// quinta-feira_D'Noite, 10/12/2026
+const h2 = document.createElement("h2");
+h2.textContent = "Meu novo Titulo";
+header.replaceChild(h2 , title)
