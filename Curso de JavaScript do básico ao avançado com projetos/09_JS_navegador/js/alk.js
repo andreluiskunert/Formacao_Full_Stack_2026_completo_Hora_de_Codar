@@ -36,3 +36,10 @@ console.log(header)
 const h2 = document.createElement("h2");
 h2.textContent = "Meu novo Titulo";
 header.replaceChild(h2 , title)
+// Sexta-feira_D'noite,11/12/2026-9_createTextNode
+const myText = document.createTextNode("Mais um titulo")
+console.log(myText)
+const h3 = document.createElement("h3")
+h3.appendChild(myText)
+console.log(h3)
+mainContainer.appendChild(h3)
