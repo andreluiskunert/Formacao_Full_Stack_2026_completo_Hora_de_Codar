@@ -27,11 +27,11 @@ console.log(header)
 // const navLinks = document.querySelector("nav ul")
 // const li = document.createElement("li")
 // navLinks.appendChild(li)
-// console.log()
+console.log()
 // Quarta-feira_D'noite,06/12/20026
-// const navLinks = document.querySelector("nav li")
-// const li = document.createElement("li")
-// navLinks.appendChild(li)
+const navLinks = document.querySelector("nav li")
+const li = document.createElement("li")
+navLinks.appendChild(li)
 // quinta-feira_D'Noite, 10/12/2026
 const h2 = document.createElement("h2");
 h2.textContent = "Meu novo Titulo";
@@ -43,3 +43,14 @@ const h3 = document.createElement("h3")
 h3.appendChild(myText)
 console.log(h3)
 mainContainer.appendChild(h3)
+// Domingo_D'noite, 13/12/2026
+// 10_ trabalhando com Atributos
+const firstLink = navLinks.querySelector("a")
+console.log(firstLink)
+firstLink.setAttribute("href", "https://www.google.com")
+console.log(firstLink.getAttribute("href"))
+firstLink.setAttribute("target", "_blank")
+// 11_altura e largura
+const footer = document.querySelector("footer")
+console.log(footer.offsetWidth);
+console.log(footer.offsetHeight);
