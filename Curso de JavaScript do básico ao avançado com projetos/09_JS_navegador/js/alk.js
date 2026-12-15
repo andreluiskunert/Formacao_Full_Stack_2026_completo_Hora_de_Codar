@@ -54,3 +54,7 @@ firstLink.setAttribute("target", "_blank")
 const footer = document.querySelector("footer")
 console.log(footer.offsetWidth);
 console.log(footer.offsetHeight);
+// Segunda-Feira_D'Noite, 14/12/2026
+// 12 - posicao do elemento
+const product1 = products[0];
+console.log(product1.getBoundingClientRect())
