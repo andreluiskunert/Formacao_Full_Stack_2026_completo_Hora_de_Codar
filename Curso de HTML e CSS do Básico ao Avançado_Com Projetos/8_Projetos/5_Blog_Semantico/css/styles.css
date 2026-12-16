@@ -4,3 +4,37 @@
 h1{
     color: red;
 } */
+ /* geral */
+ *{
+    padding: 0;
+    margin: 0;
+    font-family: Georgia;
+ }
+ ul{
+    list-style: none;
+ }
+ a{
+    text-decoration: none;
+    color: #444;
+    transition: 0.4s;
+ }
+ a:hover{
+    color: #37a1f7;
+ }
+ /* navbar */
+ #navbar{
+    padding: 1.5rem 2.5rem;
+    border: 2px solid #dddd;
+ }
+ #navbar-inner{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: a auto;
+ }
+ #nav-links {
+    display: flex;
+    gap: 1rem;
+ }
+ /* contéudo principal */
