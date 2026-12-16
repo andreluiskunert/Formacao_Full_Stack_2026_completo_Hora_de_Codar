@@ -58,3 +58,13 @@ console.log(footer.offsetHeight);
 // 12 - posicao do elemento
 const product1 = products[0];
 console.log(product1.getBoundingClientRect())
+// Terça-feira_D'Noite, 15/12/2026
+// 13 CSS com JS
+mainContainer.style.color ="red";
+mainContainer.style.backgroundColor ="#3333";
+mainContainer.style.paddingBottom = "15";
+// 14_ alterando estiloes de varios elementos
+for (const li of listItens) {
+    li.style.backgroundColor = "red";
+    
+}
