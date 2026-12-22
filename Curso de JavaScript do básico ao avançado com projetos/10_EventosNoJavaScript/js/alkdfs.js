@@ -16,3 +16,15 @@ thirdBtn.addEventListener("click", () => {
     console.log("Evento removido")
     secondBtn.removeEventListener("click", imprimirMensagem)
 })
+// Segunda-feira_D'noite,21/12/2026
+// Objeto do Evento
+const myTitle = document.querySelector("#my-title")
+myTitle.addEventListener("clik", (event) =>{
+  console.log(event)  
+  console.log(event.srcElement);
+    console.log(event.offsetX)
+  console.log(event.pointerType);
+  console.log(event.target)
+
+
+})
