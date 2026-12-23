@@ -29,3 +29,46 @@
     align-items: center;
     gap: 10px;
  }
+ /* Terça-feira_D'noite, 22/12/2026 */
+ .logo img{
+  width: 40px;
+ }
+.nav {
+   display: flex;
+   gap: 20px;
+}
+.nav a {
+   color: #FFa500;
+   text-decoration: none;
+   font-weight: bold;
+   transition: 0.3s;
+}
+.nav a:hover {
+   color: #e69500;
+}
+.user-options {
+   display: flex;
+   align-items: center;
+   gap: 15px;
+}
+.user-options a {
+   color: #ffff;
+   text-decoration: none;
+}
+.user-options input[type="text"]{
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #FFa500;
+}
+/* Responsividade */
+@media(max-with: 1024){
+   .top-bar{
+      flex-direction: column;
+      gap: 15px;
+      padding: 30px;
+   }
+   
+   .logo h1{
+      margin: 0;
+   }
+}
