@@ -38,3 +38,10 @@ containerBtn.addEventListener("click", () =>{
 btnInsideContainer.addEventListener("click", () =>{
   console.log("Evento 1")
 })
+//Quarta-feira_D'noite, 23/12/2026
+// Ações defaut
+const a = document.querySelector("a")
+a.addEventListener("click", (e) =>{
+  e.preventDefault();
+  console.log("Pagina não alterou ")
+} )
