@@ -40,8 +40,24 @@ btnInsideContainer.addEventListener("click", () =>{
 })
 //Quarta-feira_D'noite, 23/12/2026
 // Ações defaut
+// Sexta-feira_D'noite, 01/01/2027
 const a = document.querySelector("a")
 a.addEventListener("click", (e) =>{
   e.preventDefault();
   console.log("Pagina não alterou ")
 } )
+// Eventos de tela 
+document.addEventListener("keyup", (e) =>{
+  console.log(`Soltou a tecla ${e.key}`)
+});
+document.addEventListener("keydown", (e) =>{
+  console.log(`Abertou a tecla ${e.key}`)
+});
+// Eventos de mouse
+const mouseEvents = document.querySelector("#mouse");
+mouseEvents.addEventListener("mousedown", () =>{
+  console.log("pressionou botão")
+});
+mouseEvents.addEventListener("mouseup", () =>{
+  console.log("soltou o  botão")
+});
